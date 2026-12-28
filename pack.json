@@ -1,0 +1,9 @@
+{
+  "name":"关卡作者署名",
+  "description":"在“准备、安放、种植”结束、战斗开始时，用游戏原有的文字动画显示一次“关卡作者：名字”。重开关卡会重新显示。\n\n署名直接来自本关 LevelDefinition 的 WrittenBy 字段。功夫世界第 4 关等有署名的关卡可以看到提示。神秘埃及等未填写署名的关卡会自动跳过。每日关卡和自定义关卡使用同一规则。\n\n需要 GP-Next 的 JS Modding。适配 0.16.31，不修改关卡文件或存档。",
+  "uuid":"levelcredits.ge.6d4827ab",
+  "version":"1.0.0",
+  "packFormatVersion":1,
+  "apiVersion":2,
+  "js":{"entry":"scripts/main.js","requiresTrustedExecution":true}
+}
