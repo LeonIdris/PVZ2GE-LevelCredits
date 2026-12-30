@@ -23,3 +23,7 @@
 [下载最新版本](https://github.com/LeonIdris/PVZ2GE-LevelCredits/releases/latest)
 
 按 F9 打开 GP-Next，开启 JS Modding，在模组管理中导入 ZIP 文件并启用。
+
+## 许可协议
+
+[MIT](LICENSE) 仅适用于 LeonIdris 有权独立授权的原创代码和文档。游戏原有内容和第三方素材仍受各自的许可条款约束。
